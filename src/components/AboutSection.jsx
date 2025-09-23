@@ -12,20 +12,21 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Passionate about Software Development
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+              I am a motivated Computer Science undergraduate at the National
+              Institute of Business Management with a strong foundation in
+              programming. algorithms, and data structures.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              Having completed a Diploma in Software, I am passionate about
+              software engineering, web development, and continuous learning.
+              Eager to apply my skills in a collaborative environment. I am
+              actively seeking an associate role to contribute to innovative
+              projects and further develop my expertise.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -33,9 +34,9 @@ export const AboutSection = () => {
                 {" "}
                 Get In Touch
               </a>
-
               <a
-                href=""
+                href="/CV.pdf" // public folder එකේ file path
+                download // download attribute
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
@@ -50,10 +51,13 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg"> Web Development</h4>
+                  <h4 className="font-semibold text-lg">
+                    {" "}
+                    Web & Mobile Apps Development
+                  </h4>
                   <p className="text-muted-foreground">
-                    Creating responsive websites and web applications with
-                    modern frameworks.
+                    Creating responsive websites,web applications & mobile apps
+                    with modern frameworks.
                   </p>
                 </div>
               </div>
@@ -64,10 +68,12 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">UI/UX Design</h4>
+                  <h4 className="font-semibold text-lg">
+                    Databases: Experienced with relational and non-relational
+                    databases
+                  </h4>
                   <p className="text-muted-foreground">
-                    Designing intuitive user interfaces and seamless user
-                    experiences.
+                    including MySQL, MongoDB, OracleDB, and Firebase.
                   </p>
                 </div>
               </div>

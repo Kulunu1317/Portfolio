@@ -3,32 +3,58 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
-    image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    title: "House Price Prediction using Machine Learning",
+    description:
+      "I recently completed a project focused on predicting house selling prices using various numerical and categorical features.",
+    image: "ML.png",
+    tags: ["Python"],
+    demoUrl:
+      "https://www.linkedin.com/posts/kulunu-wijeweera-2aa299323_machinelearning-datascience-python-activity-7371243009130266625-eWly?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFG732IBBvsJAlLgkIpsCpJwygJw__ha9Ag",
+    githubUrl: "https://github.com/Kulunu1317/Machine-Learning-Course-Work.git",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Ray spire Mobile Application",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
-    image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "#",
-    githubUrl: "#",
+      "Thrilled to share my latest group project in Mobile Application Development!.",
+    image: "/projects/MAD.png",
+    tags: ["Android (Kotlin)", "FireBase"],
+    demoUrl:
+      "https://www.linkedin.com/posts/kulunu-wijeweera-2aa299323_kotlin-mobileapplication-firebase-activity-7357325328484081664-oAR_?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFG732IBBvsJAlLgkIpsCpJwygJw__ha9Ag",
+    githubUrl: "https://github.com/Kulunu1317/Bakery-Managment-System.git",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "Smart Waste Managment with Arduino-Powered Robotics",
+    description: "Efficient waste management is crucial for cleaner cities.",
+    image: "/projects/Truck.png",
+    tags: ["C++"],
+    demoUrl:
+      "https://www.linkedin.com/posts/kulunu-wijeweera-2aa299323_arduino-robotics-automation-activity-7324709810434727936-Rrpp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFG732IBBvsJAlLgkIpsCpJwygJw__ha9Ag",
+    githubUrl:
+      "https://github.com/Kulunu1317/Smart-Garbage-Collecting-Vehicle-.git",
+  },
+  {
+    id: 4,
+    title: "Managment System of a Bakery Shop",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
+      "The management system has a user-friendly interface that allows cashiers or owners to easily navigate through the functionalities..",
+    image: "/projects/EAD.png",
+    tags: ["Java", "MySQL"],
+    demoUrl:
+      "https://www.linkedin.com/posts/kulunu-wijeweera-2aa299323_module-name-enterprise-application-development-activity-7251938852775366656-2ph8?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFG732IBBvsJAlLgkIpsCpJwygJw__ha9Ag",
+    githubUrl: "https://github.com/Kulunu1317/Bakery-Managment-System.git",
+  },
+  {
+    id: 5,
+    title: "Development Modern Web",
+    description:
+      "The management system has a user-friendly interface that allows clients or owners to easily navigate through the functionalities..",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["PHP", "CSS", "MySQL"],
+    demoUrl:
+      "https://www.linkedin.com/posts/kulunu-wijeweera-2aa299323_module-name-development-modern-web-source-activity-7251941120199331840-MG2y?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFG732IBBvsJAlLgkIpsCpJwygJw__ha9Ag",
+    githubUrl: "https://github.com/Kulunu1317/Development-Modern-Web.git",
   },
 ];
 
@@ -100,7 +126,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/Kulunu1317"
           >
             Check My Github <ArrowRight size={16} />
           </a>
